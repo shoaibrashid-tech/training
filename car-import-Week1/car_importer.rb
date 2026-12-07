@@ -23,6 +23,8 @@ class CarImporter
                 FOREIGN KEY(dealer_id) REFERENCES dealers(id)
             );
         SQL
+        @db.execute("CREATE INDEX index_cars_make ON cars(make);")
+        @db.execute("CREATE INDEX index_cars_dealer_id ON cars(dealer_id);")
     end
     def import_dealers_from_csv(file_path)
         CSV.foreach(file_path, headers: true) do |row|
