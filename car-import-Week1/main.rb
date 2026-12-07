@@ -1,4 +1,4 @@
-require_relative "car_importer"
+require_relative "lib/car_importer"
 
 importer = CarImporter.new
 
