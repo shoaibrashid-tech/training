@@ -1,0 +1,51 @@
+make,model,price,dealer_id
+Toyota,Corolla,21500.00,1
+Toyota,Camry,27800.00,1
+Toyota,Land Cruiser,89500.00,1
+Toyota,RAV4,31200.00,1
+Toyota,Hilux,34900.00,1
+Honda,Civic,23900.00,2
+Honda,Accord,28700.00,2
+Honda,CR-V,32400.00,2
+Honda,Pilot,41800.00,2
+Honda,HR-V,25600.00,2
+Nissan,Altima,26300.00,3
+Nissan,Patrol,72900.00,3
+Nissan,Sunny,17800.00,3
+Nissan,X-Trail,30500.00,3
+Nissan,Kicks,21900.00,3
+Hyundai,Elantra,20900.00,4
+Hyundai,Sonata,26400.00,4
+Hyundai,Tucson,29800.00,4
+Hyundai,Santa Fe,36700.00,4
+Hyundai,Accent,16500.00,4
+Kia,Sportage,28900.00,5
+Kia,Sorento,35400.00,5
+Kia,Cerato,19900.00,5
+Kia,Telluride,44600.00,5
+Kia,Picanto,13800.00,5
+Ford,Mustang,45200.00,6
+Ford,Explorer,42300.00,6
+Ford,F-150,51800.00,6
+Ford,Ranger,33700.00,6
+Ford,Edge,37600.00,6
+Chevrolet,Tahoe,62400.00,7
+Chevrolet,Malibu,24800.00,7
+Chevrolet,Camaro,39900.00,7
+Chevrolet,Silverado,49500.00,7
+Chevrolet,Captiva,26900.00,7
+BMW,3 Series,48900.00,8
+BMW,5 Series,63500.00,8
+BMW,X5,79800.00,8
+BMW,X3,56200.00,8
+BMW,M4,88700.00,8
+Mercedes-Benz,C-Class,52300.00,9
+Mercedes-Benz,E-Class,68900.00,9
+Mercedes-Benz,GLE,84600.00,9
+Mercedes-Benz,G-Class,159000.00,9
+Mercedes-Benz,A-Class,38400.00,9
+Lexus,ES,46700.00,10
+Lexus,RX,58900.00,10
+Lexus,LX,112500.00,10
+Mitsubishi,Pajero,39800.00,10
+Mitsubishi,Outlander,31500.00,10
